@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Фотогалерея - Алгебра логики</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .menu {
+            background: #E8D5C4;
+            padding: 10px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .menu a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        .menu a:hover {
+            text-decoration: underline;
+        }
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .gallery-item {
+            text-align: center;
+            width: 180px;
+        }
+        .gallery-item img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .gallery-item a:hover img {
+            opacity: 0.8;
+        }
+        .caption {
+            margin-top: 8px;
+            font-weight: bold;
+        }
+        footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 12px;
+            color: #777;
+        }
+        .note {
+            text-align: center;
+            font-style: italic;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu">
+        <a href="index.html">Главная</a>
+        <a href="about.html">Об авторе</a>
+        <a href="gallery.html">Фотогалерея</a>
+        <a href="euler.html">Инт. изображение</a>
+        <a href="video.html">Инт. видео</a>
+        <a href="mindmap.html">Интеллект-карта</a>
+    </div>
+
+
+    <h1>Фотогалерея</h1>
+
+    <div class="gallery">
+        <div class="gallery-item">
+            <a href="Заготовки/photo1.jpg" target="_blank">
+                <img src="Заготовки/photo1.jpg" alt="Инверсия">
+            </a>
+            <div class="caption">Инверсия (НЕ)</div>
+        </div>
+        <div class="gallery-item">
+            <a href="Заготовки/photo2.jpg" target="_blank">
+                <img src="Заготовки/photo2.jpg" alt="Конъюнкция">
+            </a>
+            <div class="caption">Конъюнкция (И)</div>
+        </div>
+        <div class="gallery-item">
+            <a href="Заготовки/photo3.jpg" target="_blank">
+                <img src="Заготовки/photo3.jpg" alt="Дизъюнкция">
+            </a>
+            <div class="caption">Дизъюнкция (ИЛИ)</div>
+        </div>
+    </div>
+
+    <div class="note">Нажмите на изображение, чтобы открыть в полном размере</div>
+
+
+</body>
+</html>
